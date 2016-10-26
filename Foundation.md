@@ -26,3 +26,5 @@ ajouter les lignes suivantes à la fin des pages du site (footer) :
    $(document).foundation();
 </script>
 ```
+
+et copier le fichier "node-modules/foundation-sites/dist/foudation.js" dans "public/js/"
