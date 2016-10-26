@@ -27,4 +27,4 @@ ajouter les lignes suivantes à la fin des pages du site (footer) :
 </script>
 ```
 
-et copier le fichier "node-modules/foundation-sites/dist/foudation.js" dans "public/js/"
+et copier le fichier "node-modules/foundation-sites/dist/foundation.js" dans "public/js/"
