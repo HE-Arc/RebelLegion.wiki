@@ -1,5 +1,5 @@
 1. caractère
- * site ambiance star wars côté "gentils", avec un accent "Suisse"
+ * site ambiance star wars côté "gentils", avec un accent Suisse
 
 2. palette de couleurs
  * bleu foncé rgb(44, 56, 64), blanc rgb(220,220,220), noir rgb(20,20,20), rouge et gris
