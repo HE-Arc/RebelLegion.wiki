@@ -6,4 +6,4 @@
  * Sur fond clair : rouge rgb(214,50,50), gris rgb(161,157,157) , blanc rgb(10,10,10)
 
 3. typographie
- * TODO
+ * TODO => voir googlefonts
