@@ -14,3 +14,6 @@ Voici la configuration utilisée pour l'envoi automatique de mail en cas de rese
 
 pour le mot de passe, j'ai demandé à google un mot de passe d'application (apparemment, cela est nécessaire
 si on à une validation en 2 étapes sur son compte gmail)
+
+
+Attention, un reboot du serveur est nécessaire car les informations du .env sont mis en cache au démarrage.
